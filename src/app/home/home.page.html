@@ -1,0 +1,35 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>
+      Blank
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-button (click)="Somar()"id="Somar - alert">Somar - alert</ion-button> </ion-button>
+<ion-button (click)="Somar()"id="open - toast">Somar - alert</ion-button> </ion-button>
+
+<ion-alert
+  trigger="present-alert"
+  header="Calculadora"
+  subHeader="Soma de valores"
+  message="Soma={{res}}"
+  [buttons]="alertButtons">
+></ion-alert>
+
+  <ion-toast trigger="open-toast" message="Soma={{res}}" [duration]="5000"></ion-toast>
+  <div id="container">
+
+    <ion-radio-group value="strawberries" [(ngModels)]="Frutas">
+      <ion-radio value="grapes">Grapes</ion-radio><br />
+      <ion-radio value="strawberries">Strawberries</ion-radio><br />
+      <ion-radio value="pineapple">Pineapple</ion-radio><br />
+      <ion-radio value="cherries">Cherries</ion-radio>
+    </ion-radio-group>
+
+    <strong>Ready to create an app?</strong>
+    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  </div>
+</ion-content>
+
+<ion-button (click)="setOpen(true)">Click Me</ion-button>
